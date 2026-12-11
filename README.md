@@ -2,6 +2,12 @@ surf - simple webkit-based browser
 ==================================
 surf is a simple Web browser based on WebKit/GTK+.
 
+## Make and install
+
+```sh
+make WAYLAND=1 && sudo make WAYLAND=1 install
+```
+
 ## Wayland Support
 
 Surf now supports native Wayland rendering in addition to X11. This provides better integration with Wayland compositors and improved security.

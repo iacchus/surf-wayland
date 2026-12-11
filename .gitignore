@@ -1,2 +1,4 @@
 *.o
 thoughts/
+surf
+webext-surf.so
